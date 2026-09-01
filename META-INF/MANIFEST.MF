@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Footeware Demo e4 Target Platform
+Bundle-SymbolicName: ca.footeware.e4.targetplatform
+Bundle-Version: 0.0.1.qualifier
+Bundle-Vendor: Footeware.ca
+Automatic-Module-Name: ca.footeware.e4.targetplatform
+Bundle-RequiredExecutionEnvironment: JavaSE-25
